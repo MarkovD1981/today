@@ -1,0 +1,30 @@
+# Логи Airflow
+logs/
+dags/*.log
+airflow.db
+airflow-webserver.pid
+standalone_admin_password.txt
+
+.idea/
+config/airflow.cfg
+
+# Временные файлы PyCharm
+.idea/
+*.iml
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Виртуальные окружения
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Большие/временные файлы
+*.tmp
+*.swp
+
+# Переменные окружения (секреты не в репо!)
+.env
